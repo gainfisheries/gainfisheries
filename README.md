@@ -20,6 +20,7 @@
 
 ### ⭐ Recent Stars
 
+- [atsolute/pitcrew](https://github.com/atsolute/pitcrew) - Drivers change. Pitcrew keeps the race going. An agent skill that lets every session, in Claude Code, Codex, Cursor and more, on any machine, pick up where the last one stopped.
 
 ### 📫 How to reach me:
   - Twitter   : <https://twitter.com/gainfisheries>
